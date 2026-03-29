@@ -38,6 +38,13 @@ backup of datafile
 
 <img width="1034" height="361" alt="image" src="https://github.com/user-attachments/assets/22a511c2-93dc-490f-ae55-32add0d2849e" />
 
+# cold backup
+
+'cp *.dbf /u02/cold_backup'
+'cp *.log /u02/cold_backup'
+'cp control01.ctl /u02/cold_backup'
+'
+
 
 
 
