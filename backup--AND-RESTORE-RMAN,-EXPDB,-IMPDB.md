@@ -30,6 +30,8 @@ backup of datafile
 
 'backup datafile '/u01/app/oracle/oradata/ORCL/users01.dbf';'
 
+<img width="1357" height="334" alt="image" src="https://github.com/user-attachments/assets/53fd46d6-34cd-46c5-a7d5-b771fc852427" />
+
 
 
 
