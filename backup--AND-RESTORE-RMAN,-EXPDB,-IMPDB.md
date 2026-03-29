@@ -28,6 +28,8 @@ backup of datafile
 
 <img width="1354" height="334" alt="image" src="https://github.com/user-attachments/assets/6608887c-bf21-49de-ac0e-0fb0a4b8af8e" />
 
+'backup datafile '/u01/app/oracle/oradata/ORCL/users01.dbf';'
+
 
 
 
