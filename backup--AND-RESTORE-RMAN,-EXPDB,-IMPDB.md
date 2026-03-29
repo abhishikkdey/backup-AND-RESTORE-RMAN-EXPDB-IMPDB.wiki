@@ -32,6 +32,11 @@ backup of datafile
 
 <img width="1357" height="334" alt="image" src="https://github.com/user-attachments/assets/53fd46d6-34cd-46c5-a7d5-b771fc852427" />
 
+# to view parameter of rman
+
+'show all;'
+
+<img width="1034" height="361" alt="image" src="https://github.com/user-attachments/assets/22a511c2-93dc-490f-ae55-32add0d2849e" />
 
 
 
