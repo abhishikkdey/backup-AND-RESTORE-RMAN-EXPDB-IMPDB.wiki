@@ -43,7 +43,32 @@ backup of datafile
 'cp *.dbf /u02/cold_backup'
 'cp *.log /u02/cold_backup'
 'cp control01.ctl /u02/cold_backup'
-'
+
+# restore spfile and pfile
+RMAN> startup nomount
+
+startup failed: ORA-01078: failure in processing system parameters
+LRM-00109: could not open parameter file '/u01/app/oracle/product/19.0.0/dbhome_1/dbs/initorcl.ora'
+
+starting Oracle instance without parameter file for retrieval of spfile
+
+'restore spfile from '/u01/app/oracle/fast_recovery_area/ORCL/autobackup/2026_03_29/o1_mf_s_1229200772_nwlj5doo_.bkp';'
+
+<img width="1335" height="212" alt="image" src="https://github.com/user-attachments/assets/8508b5f5-36d4-40b5-a554-02e25626d44f" />
+
+'restore controlfile from '/u01/app/oracle/fast_recovery_area/ORCL/autobackup/2026_03_29/o1_mf_s_1229200772_nwlj5doo_.bkp';'
+
+<img width="1184" height="227" alt="image" src="https://github.com/user-attachments/assets/13acecc1-7889-4f59-ab6d-2f02817f47d5" />
+
+<img width="707" height="97" alt="image" src="https://github.com/user-attachments/assets/335f0a21-77ac-442a-ab42-e389452d1e5e" />
+
+'restore database;'
+
+'recover database;'
+
+'alter database open resetlogs;'
+
+
 
 
 
