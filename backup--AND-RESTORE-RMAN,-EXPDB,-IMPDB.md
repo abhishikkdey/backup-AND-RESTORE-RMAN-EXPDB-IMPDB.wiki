@@ -22,6 +22,11 @@ BACKUP PIECE IS STORE UNDER '/u01/app/oracle/fast_recovery_area/ORCL/backupset/'
 
 <img width="829" height="158" alt="image" src="https://github.com/user-attachments/assets/c46f3a59-9d5c-411b-a859-00a08b32cd60" />
 
+backup of datafile
+
+'backup datafile 5;'
+
+<img width="1354" height="334" alt="image" src="https://github.com/user-attachments/assets/6608887c-bf21-49de-ac0e-0fb0a4b8af8e" />
 
 
 
