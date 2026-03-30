@@ -74,6 +74,12 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 <img width="811" height="290" alt="image" src="https://github.com/user-attachments/assets/46c4512f-d4df-4acb-9150-5862ea115613" />
 
+'create table emp_copy as select * from emp;'
+
+'insert into emp_copy select * from emp_test;'
+
+
+
 
 
 
