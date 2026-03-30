@@ -90,6 +90,23 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 <img width="1360" height="412" alt="image" src="https://github.com/user-attachments/assets/db27900a-6a52-4f21-b0c1-cb4ff79d95dc" />
 
+<img width="658" height="159" alt="image" src="https://github.com/user-attachments/assets/bb267f58-5e7d-4e00-bbc3-8aa9c4d93056" />
+
+# user datafile remove by user then how to restore user datafile from backup
+
+<img width="551" height="169" alt="image" src="https://github.com/user-attachments/assets/45b692c3-3a84-4258-ba6b-8e5b5a4f8632" />
+
+' alter database datafile '/u01/app/oracle/oradata/ORCL/users01.dbf' offline;'
+
+'restore datafile 7;'
+
+'recover datafile 7;'
+
+'alter database datafile 7 online;'
+
+<img width="665" height="395" alt="image" src="https://github.com/user-attachments/assets/654b565f-2ef3-485a-8b62-68f355df46e0" />
+
+
 
 
 
