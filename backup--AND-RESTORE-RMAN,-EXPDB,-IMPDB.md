@@ -84,6 +84,11 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 <img width="1352" height="448" alt="image" src="https://github.com/user-attachments/assets/3f629185-d54d-4592-9651-bba40316c83b" />
 
+# cumulative backup always start with level 0
+
+'backup incremental level 1 cumulative database;'
+
+<img width="1360" height="412" alt="image" src="https://github.com/user-attachments/assets/db27900a-6a52-4f21-b0c1-cb4ff79d95dc" />
 
 
 
