@@ -78,6 +78,13 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 'insert into emp_copy select * from emp_test;'
 
+# level 1 backup
+
+'backup incremental level 1 database;'
+
+<img width="1352" height="448" alt="image" src="https://github.com/user-attachments/assets/3f629185-d54d-4592-9651-bba40316c83b" />
+
+
 
 
 
