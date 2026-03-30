@@ -68,6 +68,13 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 'alter database open resetlogs;'
 
+# incremental level 0 backups
+
+'backup incremental level 0 database;'
+
+<img width="811" height="290" alt="image" src="https://github.com/user-attachments/assets/46c4512f-d4df-4acb-9150-5862ea115613" />
+
+
 
 
 
