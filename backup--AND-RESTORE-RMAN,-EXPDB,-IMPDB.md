@@ -155,7 +155,7 @@ RMAN>
 
 'recover database;'
 
-'lter database open resetlogs;'
+'alter database open resetlogs;'
 
 
 
