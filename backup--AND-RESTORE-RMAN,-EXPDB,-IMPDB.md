@@ -151,6 +151,14 @@ RMAN>
 
 'restore database;'
 
+<img width="1083" height="262" alt="image" src="https://github.com/user-attachments/assets/e69696b7-5210-4ca9-bb32-005ec548a2bc" />
+
+'recover database;'
+
+'lter database open resetlogs;'
+
+
+
 
 
 
