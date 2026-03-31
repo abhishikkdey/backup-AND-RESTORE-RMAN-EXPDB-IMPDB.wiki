@@ -117,6 +117,13 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 'scp -r 2026_03_30 oracle@192.168.21.193:/u02/backup'
 
+<img width="439" height="121" alt="image" src="https://github.com/user-attachments/assets/f1e0102d-4127-4382-9f31-b2b231f95ac1" />
+
+<img width="899" height="184" alt="image" src="https://github.com/user-attachments/assets/56f6b0bf-65da-410b-8e4a-38c01286dc7d" />
+
+<img width="739" height="176" alt="image" src="https://github.com/user-attachments/assets/9d9e65c8-0083-4bf7-b69e-ecf651f9a36f" />
+
+
 
 
 
