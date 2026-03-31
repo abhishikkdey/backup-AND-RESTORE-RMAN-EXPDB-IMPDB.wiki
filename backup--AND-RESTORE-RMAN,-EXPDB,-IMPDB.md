@@ -106,6 +106,18 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 <img width="665" height="395" alt="image" src="https://github.com/user-attachments/assets/654b565f-2ef3-485a-8b62-68f355df46e0" />
 
+# backup database from one serer (vm) and restore from another vm server
+
+## copy and transfer the autoback through scp
+
+'scp o1_mf_s_1229295314_nwodj37l_.bkp oracle@192.168.21.193:/u02/backup'
+
+
+<img width="1338" height="206" alt="image" src="https://github.com/user-attachments/assets/d1242a3f-c504-4584-b8db-3573f387d845" />
+
+
+
+
 
 
 
