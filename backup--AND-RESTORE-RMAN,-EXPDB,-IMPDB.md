@@ -123,6 +123,34 @@ starting Oracle instance without parameter file for retrieval of spfile
 
 <img width="739" height="176" alt="image" src="https://github.com/user-attachments/assets/9d9e65c8-0083-4bf7-b69e-ecf651f9a36f" />
 
+'cat initorcl'
+
+<img width="1266" height="99" alt="image" src="https://github.com/user-attachments/assets/bdaf3e2c-3fc1-4f75-b3b1-6c622e475a13" />
+
+
+RMAN> startup nomount
+
+Oracle instance started
+
+Total System Global Area    1509945616 bytes
+
+Fixed Size                     8896784 bytes
+Variable Size                939524096 bytes
+Database Buffers             553648128 bytes
+Redo Buffers                   7876608 bytes
+
+RMAN> 
+
+<img width="773" height="269" alt="image" src="https://github.com/user-attachments/assets/40fd41ae-35a5-4421-ad3f-3af5bae5149c" />
+
+'alter database mount;'
+
+'catalog start with '/u02/backup';'
+
+<img width="868" height="295" alt="image" src="https://github.com/user-attachments/assets/4203149a-17f0-4aa0-b8aa-75909e8829ed" />
+
+'restore database;'
+
 
 
 
